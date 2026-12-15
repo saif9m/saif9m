@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Saif Mahmood 👋
 
-<!--
-**saif9m/saif9m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BA in Geography (UC Santa Barbara) | IT Support & Aspiring GIS System Administrator**  
+📍 Corona, CA | [LinkedIn](https://www.linkedin.com/in/saif-mahmood)
 
-Here are some ideas to get you started:
+I combine spatial analysis and cartography with hands-on IT troubleshooting and hardware diagnostics. I am currently studying for my **CompTIA Network+ (N10-009)** certification and looking for entry-level IT Support, Classroom/Multimedia Tech, or GIS Technician opportunities in the Inland Empire.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Technical Skills
+* **GIS & Spatial Analysis:** ArcGIS Pro, Network Analyst (Service Areas), Getis-Ord Gi* Hot Spot Analysis, Spatial Joins, Cartographic Layout & Bivariate Mapping
+* **IT Hardware & Support:** Custom PC Building & Diagnostics, Cross-Platform Troubleshooting (Windows, macOS, Linux, Chrome OS, iOS, Android), A/V & Peripheral Setup
+* **Software & Programming:** Microsoft 365 (Excel, Access), Adobe Creative Cloud, OBS Studio, Python & C++ (Academic Coursework)
+
+#### Featured Project
+* **[Mapping Crime Vulnerability & Food Insecurity in Los Angeles](https://github.com/saif9m/la-crime-food-insecurity-gis):** UCSB GEOG 176A spatial modeling project analyzing violent crime rates, law enforcement drive-time service areas, and USDA SNAP retailer access across 2,666 Census Block Groups.
